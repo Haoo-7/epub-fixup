@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="460" viewBox="0 0 1200 460"
+     role="img" aria-labelledby="title desc">
+  <title id="title">epub-fixup — 中文学术 EPUB 排版、脚注与目录修复工具集</title>
+  <desc id="desc">结合手绘校勘排版规格与定制书页和墨水屏阅读器主视觉，展示将错乱中文 EPUB 修复为兼顾 KOReader 页底脚注与微信读书弹窗的标准结构。</desc>
+
+  <defs>
+    <!-- Soft warm ambient drop shadow under the physical still-life cluster -->
+    <radialGradient id="ambient-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1B1917" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#1B1917" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#1B1917" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Full opaque editorial paper canvas (safe on GitHub Light & Dark themes) -->
+  <rect width="1200" height="460" rx="24" fill="#FBF8F3"/>
+  <rect x="1" y="1" width="1198" height="458" rx="23" fill="none" stroke="#E2DDD3" stroke-width="2"/>
+
+  <!-- Subtle top & bottom folio registration rules -->
+  <line x1="56" y1="30" x2="1144" y2="30" stroke="#EBE6DC" stroke-width="1"/>
+  <line x1="56" y1="432" x2="1144" y2="432" stroke="#EBE6DC" stroke-width="1"/>
+
+  <!-- Left column: Project Identity, Value, Proof Chips, First Command -->
+  <g id="title-block" transform="translate(56 54)">
+    <!-- Eyebrow tag -->
+    <rect x="0" y="0" width="44" height="26" rx="6" fill="#FDF2F0" stroke="#B9382C" stroke-width="1.5"/>
+    <text x="22" y="18" text-anchor="middle" fill="#B9382C"
+          font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', serif"
+          font-size="16" font-weight="700">[注]</text>
+    <text x="58" y="19" fill="#6B655D"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="600" letter-spacing="1.2">EPUB-FIXUP · AGENT SKILL &amp; TOOLKIT</text>
+
+    <!-- Main repository title -->
+    <text x="-2" y="96" fill="#1B1917"
+          font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', serif"
+          font-size="64" font-weight="700" letter-spacing="-1">epub-fixup</text>
+
+    <!-- Plain-language value proposition -->
+    <text x="0" y="148" fill="#2E2A26"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="25" font-weight="600">把脚注错乱、目录塌陷的中文学术 EPUB</text>
+    <text x="0" y="186" fill="#2E2A26"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="25" font-weight="600">修成标准 EPUB 3.0，通用适配主流阅读器</text>
+
+    <!-- Real verifiable capability badges -->
+    <g transform="translate(0 218)">
+      <rect x="0" y="0" width="184" height="36" rx="8" fill="#F3EFE6" stroke="#DCD5C7" stroke-width="1.2"/>
+      <text x="92" y="24" text-anchor="middle" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18" font-weight="600">标准库零依赖校验</text>
+
+      <rect x="196" y="0" width="166" height="36" rx="8" fill="#F3EFE6" stroke="#DCD5C7" stroke-width="1.2"/>
+      <text x="279" y="24" text-anchor="middle" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18" font-weight="600">23 项回归测试</text>
+
+      <rect x="374" y="0" width="174" height="36" rx="8" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="1.2"/>
+      <text x="461" y="24" text-anchor="middle" fill="#2A5C6A"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="18" font-weight="700">EPUBCheck 0/0/0</text>
+    </g>
+
+    <!-- Quick command strip -->
+    <g transform="translate(0 284)">
+      <rect x="0" y="0" width="548" height="48" rx="10" fill="#1B1917"/>
+      <text x="20" y="30" fill="#E8A298"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="18" font-weight="700">$</text>
+      <text x="40" y="30" fill="#FBF8F3"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="18">python scripts/check_epub.py book.epub --json</text>
+    </g>
+  </g>
+
+  <!-- Right stage: Grounded contact shadow + transparent raster subject + precision SVG callouts -->
+  <g id="hero-subject-stage">
+    <ellipse cx="892" cy="336" rx="230" ry="40" fill="url(#ambient-shadow)"/>
+
+    <image x="634" y="64" width="500" height="334"
+           href="hero-subject.png" xlink:href="hero-subject.png"
+           preserveAspectRatio="xMidYMid meet"/>
+
+    <!-- Top callout: pointing cleanly to the e-ink reader screen -->
+    <polyline points="1008,184 976,82 938,82"
+              fill="none" stroke="#B9382C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1008" cy="184" r="4.5" fill="#B9382C"/>
+    <rect x="616" y="54" width="322" height="56" rx="10" fill="#FFFFFF" stroke="#B9382C" stroke-width="1.5"/>
+    <text x="632" y="78" fill="#B9382C"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18" font-weight="700">[1] 可选微信弹窗注号层</text>
+    <text x="632" y="100" fill="#6B655D"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16">data-wr-co → alt → class → src</text>
+
+    <!-- Bottom callout: pointing cleanly to the paper book margin, leaving crimson ribbon unobstructed -->
+    <polyline points="722,258 762,386 832,386"
+              fill="none" stroke="#2A5C6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="722" cy="258" r="4.5" fill="#2A5C6A"/>
+    <rect x="832" y="358" width="312" height="56" rx="10" fill="#FFFFFF" stroke="#2A5C6A" stroke-width="1.5"/>
+    <text x="848" y="382" fill="#2A5C6A"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18" font-weight="700">[2] EPUB 3 标准脚注语义</text>
+    <text x="848" y="404" fill="#6B655D"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16">epub:type="footnote" · 弹窗/页底</text>
+  </g>
+</svg>

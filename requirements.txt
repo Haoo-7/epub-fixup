@@ -1,0 +1,4 @@
+# Core skill scripts (check_epub.py, make_epub.py) require only Python 3.9+ stdlib.
+# Optional dependencies below are used by make_note_icons.py and epub_weread_pipeline.py:
+lxml>=5.0.0
+Pillow>=10.0.0

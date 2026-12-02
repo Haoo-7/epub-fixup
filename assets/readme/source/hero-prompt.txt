@@ -1,0 +1,8 @@
+Asset type: transparent cutout subject for a GitHub README hero
+Subject: A clean elevated three-quarter top-down editorial still-life of a minimalist matte charcoal e-ink reader beside a slightly open warm-ivory sewn-binding hardcover academic book, with a thin vermilion red (#B9382C) ribbon bookmark emerging from the lower edge of the book spine.
+Composition/framing: Compact horizontal cluster centered with generous padding on all four sides (15% empty margin around every edge, nothing cropped); reader tilted slightly on the right and open blank book pages slightly overlapping on the left-foreground.
+Details: Blank unprinted warm-ivory e-ink screen and completely blank cream paper pages with subtle tactile cotton paper texture and crisp page edges; matte anodized aluminum/charcoal e-reader bezel; clean physical bookbinding craftsmanship.
+Color palette: Warm paper ivory (#FBF8F3, #F3EFE6), deep charcoal slate (#1B1917, #2D2A26), vermilion accent bookmark (#B9382C). Do NOT use bright green anywhere in the subject, ribbon, or reflections.
+Lighting & style: Refined tactile studio editorial photography / crisp architectural product illustration hybrid; soft diffused natural daylight from the upper-left; subtle edge definition without heavy contrast.
+Constraints: One isolated object cluster only; NO text, NO letters, NO numbers, NO Chinese characters, NO logos, NO UI elements, NO symbols, NO watermark, NO floor surface, NO ground shadow, NO reflections outside the objects.
+Background: Perfectly flat, uniform solid #00ff00 chroma-key green background with zero gradient, zero texture, and zero shadow.

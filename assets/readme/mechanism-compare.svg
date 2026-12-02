@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="470" viewBox="0 0 1200 470"
+     role="img" aria-labelledby="title desc">
+  <title id="title">epub-fixup 修复前后结构对照图</title>
+  <desc id="desc">对比常见中文 EPUB 的四类典型结构缺陷与修复后兼顾 KOReader 页底脚注、微信读书弹窗与标准多级目录的输出结构。</desc>
+
+  <!-- Outer paper plate -->
+  <rect width="1200" height="470" rx="22" fill="#FBF8F3"/>
+  <rect x="1" y="1" width="1198" height="468" rx="21" fill="none" stroke="#E2DDD3" stroke-width="2"/>
+
+  <!-- Header -->
+  <g transform="translate(52 40)">
+    <rect x="0" y="0" width="44" height="26" rx="6" fill="#FDF2F0" stroke="#B9382C" stroke-width="1.5"/>
+    <text x="22" y="18" text-anchor="middle" fill="#B9382C"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="700">[01]</text>
+    <text x="58" y="19" fill="#6B655D"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="600" letter-spacing="1.2">MECHANISM · 病灶与目标结构对照</text>
+    <text x="0" y="60" fill="#1B1917"
+          font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', 'PingFang SC', serif"
+          font-size="30" font-weight="700">为什么同一个 EPUB 在不同阅读器里频频出错？</text>
+  </g>
+
+  <!-- Left panel: Broken Source -->
+  <g transform="translate(52 126)">
+    <rect x="0" y="0" width="504" height="304" rx="16" fill="#F3EFE6" stroke="#D9D2C5" stroke-width="1.5"/>
+    <rect x="24" y="20" width="10" height="24" rx="3" fill="#B9382C"/>
+    <text x="44" y="39" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">修复前 · 常见底本病灶</text>
+    <text x="480" y="38" text-anchor="end" fill="#B9382C"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="600">BEFORE</text>
+    <line x1="24" y1="58" x2="480" y2="58" stroke="#DED7CA" stroke-width="1.5"/>
+
+    <!-- Row 1 -->
+    <g transform="translate(24 76)">
+      <circle cx="10" cy="12" r="5" fill="#B9382C"/>
+      <text x="26" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">无序图标与嵌套链接</text>
+      <text x="26" y="42" fill="#6B655D"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">缺少有序属性或外层套链，弹窗失效并重复生注</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(24 134)">
+      <circle cx="10" cy="12" r="5" fill="#B9382C"/>
+      <text x="26" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">跨文件章末注与串注</text>
+      <text x="26" y="42" fill="#6B655D"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">注体集中在末尾或标签错位，页底脚注直接消失</text>
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(24 192)">
+      <circle cx="10" cy="12" r="5" fill="#B9382C"/>
+      <text x="26" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">数字 ID 与混淆路径</text>
+      <text x="26" y="42" fill="#6B655D"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">含 id="1.1" 或 *: 路径字符，校验报错且跳转失败</text>
+    </g>
+
+    <!-- Row 4 -->
+    <g transform="translate(24 250)">
+      <circle cx="10" cy="12" r="5" fill="#B9382C"/>
+      <text x="26" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">多节合一或空壳分卷页</text>
+      <text x="26" y="42" fill="#6B655D"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">平台拆分/合并章节时吞掉 L2/L3 嵌套目录层级</text>
+    </g>
+  </g>
+
+  <!-- Center Transition Arrow -->
+  <g transform="translate(566 254)">
+    <rect x="0" y="0" width="68" height="48" rx="24" fill="#1B1917"/>
+    <path d="M 22 24 L 44 24 M 36 16 L 45 24 L 36 32"
+          fill="none" stroke="#FBF8F3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right panel: Repaired Target -->
+  <g transform="translate(644 126)">
+    <rect x="0" y="0" width="504" height="304" rx="16" fill="#FFFFFF" stroke="#2A5C6A" stroke-width="2"/>
+    <rect x="24" y="20" width="10" height="24" rx="3" fill="#2A5C6A"/>
+    <text x="44" y="39" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">修复后 · 标准 EPUB 3.0 结构</text>
+    <text x="480" y="38" text-anchor="end" fill="#2A5C6A"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="700">EPUB 3 + NCX</text>
+    <line x1="24" y1="58" x2="480" y2="58" stroke="#E4EAEC" stroke-width="1.5"/>
+
+    <!-- Row 1 -->
+    <g transform="translate(24 76)">
+      <rect x="0" y="3" width="20" height="20" rx="5" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="1.5"/>
+      <path d="M 5 13 L 9 17 L 15 9" fill="none" stroke="#2A5C6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="30" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">标准语义脚注（多阅读器通用）</text>
+      <text x="30" y="42" fill="#2A5C6A"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="18">epub:type="footnote" + role="doc-*" + ↩</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(24 134)">
+      <rect x="0" y="3" width="20" height="20" rx="5" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="1.5"/>
+      <path d="M 5 13 L 9 17 L 15 9" fill="none" stroke="#2A5C6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="30" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">可选微信弹窗注号（有序图标）</text>
+      <text x="30" y="42" fill="#2A5C6A"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+            font-size="18">data-wr-co → alt → class → src 有序属性</text>
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(24 192)">
+      <rect x="0" y="3" width="20" height="20" rx="5" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="1.5"/>
+      <path d="M 5 13 L 9 17 L 15 9" fill="none" stroke="#2A5C6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="30" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">按节独立 spine 与三树合一</text>
+      <text x="30" y="42" fill="#6B655D"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">nav.xhtml、toc.ncx 与书内目录共用同一棵层级树</text>
+    </g>
+
+    <!-- Row 4 -->
+    <g transform="translate(24 250)">
+      <rect x="0" y="3" width="20" height="20" rx="5" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="1.5"/>
+      <path d="M 5 13 L 9 17 L 15 9" fill="none" stroke="#2A5C6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="30" y="18" fill="#1B1917"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="20" font-weight="700">逐条映射与零错误门禁</text>
+      <text x="30" y="42" fill="#6B655D"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+            font-size="18">noteref == target == backlink，EPUBCheck 0/0/0</text>
+    </g>
+  </g>
+</svg>

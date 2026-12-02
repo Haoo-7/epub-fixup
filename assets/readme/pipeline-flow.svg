@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="330" viewBox="0 0 1200 330"
+     role="img" aria-labelledby="title desc">
+  <title id="title">epub-fixup 五步安全重构与验证流水线</title>
+  <desc id="desc">展示从只读取证、规范拆章、双端脚注渲染、三端目录同步到分层验证的五个无覆盖阶段。</desc>
+
+  <!-- Outer paper plate -->
+  <rect width="1200" height="330" rx="22" fill="#FBF8F3"/>
+  <rect x="1" y="1" width="1198" height="328" rx="21" fill="none" stroke="#E2DDD3" stroke-width="2"/>
+
+  <!-- Header -->
+  <g transform="translate(52 38)">
+    <rect x="0" y="0" width="44" height="26" rx="6" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="1.5"/>
+    <text x="22" y="18" text-anchor="middle" fill="#2A5C6A"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="700">[02]</text>
+    <text x="58" y="19" fill="#6B655D"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="16" font-weight="600" letter-spacing="1.2">PIPELINE · 五步安全重构流程</text>
+    <text x="0" y="58" fill="#1B1917"
+          font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', 'PingFang SC', serif"
+          font-size="28" font-weight="700">不覆盖原书，每一步都有校验断言兜底</text>
+  </g>
+
+  <!-- 5 Stage Cards (width=196, gap=29 -> 5*196 + 4*29 = 980 + 116 = 1096; left=52) -->
+  <!-- Stage 1 -->
+  <g transform="translate(52 118)">
+    <rect x="0" y="0" width="196" height="140" rx="14" fill="#FFFFFF" stroke="#DCD5C7" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#B9382C"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="700">01</text>
+    <text x="18" y="64" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">只读取证</text>
+    <text x="18" y="96" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">核对 SHA-256</text>
+    <text x="18" y="120" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">路径去混淆映射</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 254 188 L 271 188 M 265 181 L 272 188 L 265 195"
+        fill="none" stroke="#9C9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(277 118)">
+    <rect x="0" y="0" width="196" height="140" rx="14" fill="#FFFFFF" stroke="#DCD5C7" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#B9382C"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="700">02</text>
+    <text x="18" y="64" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">规范拆章</text>
+    <text x="18" y="96" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">修复非法 ID</text>
+    <text x="18" y="120" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">按小节拆分 Spine</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 479 188 L 496 188 M 490 181 L 497 188 L 490 195"
+        fill="none" stroke="#9C9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(502 118)">
+    <rect x="0" y="0" width="196" height="140" rx="14" fill="#FFFFFF" stroke="#DCD5C7" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#B9382C"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="700">03</text>
+    <text x="18" y="64" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">双端脚注</text>
+    <text x="18" y="96" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">迁入同文件容器</text>
+    <text x="18" y="120" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">生成有序注号 PNG</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 704 188 L 721 188 M 715 181 L 722 188 L 715 195"
+        fill="none" stroke="#9C9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(727 118)">
+    <rect x="0" y="0" width="196" height="140" rx="14" fill="#FFFFFF" stroke="#DCD5C7" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#B9382C"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="700">04</text>
+    <text x="18" y="64" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">三端目录</text>
+    <text x="18" y="96" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">nav 与 NCX 同步</text>
+    <text x="18" y="120" fill="#6B655D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">刷新书内 HTML 目录</text>
+  </g>
+
+  <!-- Arrow 4->5 -->
+  <path d="M 929 188 L 946 188 M 940 181 L 947 188 L 940 195"
+        fill="none" stroke="#9C9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 5 (Highlighted check gate) -->
+  <g transform="translate(952 118)">
+    <rect x="0" y="0" width="196" height="140" rx="14" fill="#EEF5F7" stroke="#2A5C6A" stroke-width="2"/>
+    <text x="18" y="34" fill="#2A5C6A"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="700">05</text>
+    <text x="18" y="64" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">分层验收</text>
+    <text x="18" y="96" fill="#2A5C6A"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="600">check_epub.py</text>
+    <text x="18" y="120" fill="#2A5C6A"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="18" font-weight="600">EPUBCheck 0/0/0</text>
+  </g>
+
+  <!-- Bottom Safety Guardrail Bar -->
+  <g transform="translate(52 276)">
+    <rect x="0" y="0" width="1096" height="34" rx="8" fill="#F3EFE6"/>
+    <text x="20" y="23" fill="#1B1917"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18" font-weight="600">安全边界：写入前拒绝覆盖既有文件 · 保留原始二进制图片与字体 · 缺字/OCR 仅作定位依据，绝不凭空改字</text>
+  </g>
+</svg>
